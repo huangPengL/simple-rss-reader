@@ -1,0 +1,33 @@
+# Windows reserved device names (cannot be committed to Git)
+nul
+CON
+PRN
+AUX
+CLOCK$
+NUL
+COM*
+LPT*
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Build output
+dist/
+build/
